@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Oskar Sodel - Projects</title>
-    <meta name="description" content="Projects by Oskar Sodel – REST APIs, Flask web apps, a VS Code theme and client websites.">
+    <meta name="description" content="Projects by Oskar Sodel – REST APIs with FastAPI and Flask, a VS Code theme and a website for a real client.">
     <link rel="canonical" href="https://www.oskarsodel.pl/projects.html">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Oskar Sodel - Projects">
-    <meta property="og:description" content="Projects by Oskar Sodel – REST APIs, Flask web apps, a VS Code theme and client websites.">
+    <meta property="og:description" content="Projects by Oskar Sodel – REST APIs with FastAPI and Flask, a VS Code theme and a website for a real client.">
     <meta property="og:url" content="https://www.oskarsodel.pl/projects.html">
     <meta property="og:image" content="https://www.oskarsodel.pl/me.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -50,7 +50,7 @@
         <div class="row">
             <div class="col-lg-12 col-md-6">
                 <h1 class="gradient-text">Projects that ship</h1>
-                <p>Real projects. Real code. Real impact.</p>
+                <p>Selected work, from REST APIs to a website for a real client. Most of it is live.</p>
             </div>
         </div>
         <div class="row projectsList">
@@ -60,32 +60,33 @@
                 </div>
                 <div>
                     <h2 class="nameOfProject"><b>F1Stats 🏁</b></h2>
-                    <p>F1Stats is an asynchronous REST API built with FastAPI. It checks the local DB for drivers or races and, if missing, fetches data from an external API, computes key metrics (avg start/end position, win percentage, pole positions, podiums), persists results to PostgreSQL and returns them to the client. The project emphasizes performance (async/await, httpx), reliability (Alembic migrations) and production readiness (Docker, rate limiting).</p>
+                    <p>Async REST API for Formula 1 statistics: driver stats, season calendars and head-to-head driver comparisons. Data from the Jolpica F1 API is cached in PostgreSQL, so each record is fetched only once. Tested with pytest in GitHub Actions CI and deployed with Docker on Railway.</p>
+                    <ul class="tags" aria-label="Technologies">
+                        <li>FastAPI</li>
+                        <li>PostgreSQL</li>
+                        <li>SQLAlchemy</li>
+                        <li>Alembic</li>
+                        <li>Docker</li>
+                        <li>pytest</li>
+                        <li>GitHub Actions</li>
+                    </ul>
                     <a href="https://f1stats-production-55c7.up.railway.app/" target="_blank" class="btn button">Live Project</a>
                     <a href="https://github.com/k4rdel/f1stats" target="_blank" class="btn button">Github</a>
                 </div>
             </div>
             <div class="col-lg-4 project">
                 <div>
-                    <img src="pokestore.webp" alt="Preview of the PokeStore website" width="800" height="390">
+                    <img src="wojtsoft.webp" alt="Preview of the Wojt-soft website" width="800" height="418">
                 </div>
                 <div>
-                    <h2 class="nameOfProject"><b>PokeStore 🛍️</b></h2>
-                    <p>Flask-based web application that provides a clean interface for viewing Pokemon card sets and individual cards, searching the card catalog, and managing a personal collection. It is designed to be extensible and suitable as a small production prototype.</p>
-                    <a href="https://github.com/k4rdel/pokestore" target="_blank" class="btn button">Github</a>
-                </div>
-            </div>
-            <div class="col-lg-4 project">
-                <div>
-                    <img src="slateneon.webp" alt="Preview of the Slate Neon theme in VS Code" width="478" height="312">
-                </div>
-                <div>
-                    <h2 class="nameOfProject"><b>Slate Neon 🟩</b></h2>
-                    <p>Slate Neon is a dark, minimalist color theme for Visual Studio Code with vibrant neon accents.
-It features high contrast, colorful highlights for syntax elements and UI, making code easy to read and visually appealing.
-The theme supports popular languages like HTML, CSS, JavaScript, and Python.</p>
-                    <a href="https://marketplace.visualstudio.com/items?itemName=OskarSodel.slate-neon" target="_blank" class="btn button">Marketplace</a>
-                    <a href="https://github.com/k4rdel/slate-neon" target="_blank" class="btn button">Github</a>
+                    <span class="project-badge">Client project</span>
+                    <h2 class="nameOfProject"><b>Wojt-soft 🏢</b></h2>
+                    <p>Business website for Wojt-soft, an IT and ERP services company. I designed and built it end to end in WordPress, from structure and layout to presenting their services and ERP solutions.</p>
+                    <ul class="tags" aria-label="Technologies">
+                        <li>WordPress</li>
+                        <li>Web design</li>
+                    </ul>
+                    <a href="https://wojtsoft.pl/" target="_blank" class="btn button">Live Project</a>
                 </div>
             </div>
             <div class="col-lg-4 project">
@@ -94,9 +95,50 @@ The theme supports popular languages like HTML, CSS, JavaScript, and Python.</p>
                 </div>
                 <div>
                     <h2 class="nameOfProject"><b>Online Store 🛒</b></h2>
-                    <p>This project is a comprehensive online store application that demonstrates a full-stack web development approach, featuring both frontend and backend components. The frontend is primarily built with HTML and CSS, providing a clean, user-friendly interface and responsive design, while JavaScript enhances interactivity and user experience. The backend is developed in Python, offering robust server-side logic, including product management, user authentication, and order processing. The project showcases my ability to integrate multiple technologies and create a seamless e-commerce platform, highlighting skills in web development, UI/UX design, and backend programming.</p>
+                    <p>Online store for PC components. Users can register, log in and manage a persistent cart that updates without page reloads. Admins manage users, products and categories in a protected admin panel. Passwords are stored as salted PBKDF2 hashes.</p>
+                    <ul class="tags" aria-label="Technologies">
+                        <li>Flask</li>
+                        <li>SQLAlchemy</li>
+                        <li>Flask-Login</li>
+                        <li>Flask-Admin</li>
+                        <li>jQuery</li>
+                        <li>Render</li>
+                    </ul>
+                    <p class="project-note">Hosted on a free tier, so it may take a few seconds to wake up.</p>
                     <a href="https://online-store-38w4.onrender.com/home" target="_blank" class="btn button">Live Project</a>
                     <a href="https://github.com/k4rdel/online-store" target="_blank" class="btn button">Github</a>
+                </div>
+            </div>
+            <div class="col-lg-4 project">
+                <div>
+                    <img src="pokestore.webp" alt="Preview of the PokeStore website" width="800" height="390" loading="lazy">
+                </div>
+                <div>
+                    <h2 class="nameOfProject"><b>PokeStore 🛍️</b></h2>
+                    <p>Pokémon card catalogue: browse sets and cards with pagination, use full-text search, open card detail pages and manage a personal collection. Multilingual interface with Babel and database migrations with Alembic.</p>
+                    <ul class="tags" aria-label="Technologies">
+                        <li>Flask</li>
+                        <li>SQLAlchemy</li>
+                        <li>Alembic</li>
+                        <li>Babel</li>
+                        <li>Jinja2</li>
+                    </ul>
+                    <a href="https://github.com/k4rdel/pokestore" target="_blank" class="btn button">Github</a>
+                </div>
+            </div>
+            <div class="col-lg-4 project">
+                <div>
+                    <img src="slateneon.webp" alt="Preview of the Slate Neon theme in VS Code" width="478" height="312" loading="lazy">
+                </div>
+                <div>
+                    <h2 class="nameOfProject"><b>Slate Neon 🟩</b></h2>
+                    <p>Dark VS Code theme with soft neon accents, published on the Visual Studio Marketplace. Distinct colours for functions, classes and variables keep code readable and easy on the eyes.</p>
+                    <ul class="tags" aria-label="Technologies">
+                        <li>VS Code extension</li>
+                        <li>Marketplace</li>
+                    </ul>
+                    <a href="https://marketplace.visualstudio.com/items?itemName=OskarSodel.slate-neon" target="_blank" class="btn button">Marketplace</a>
+                    <a href="https://github.com/k4rdel/slate-neon" target="_blank" class="btn button">Github</a>
                 </div>
             </div>
             <div class="col-lg-4 project">
@@ -105,19 +147,15 @@ The theme supports popular languages like HTML, CSS, JavaScript, and Python.</p>
                 </div>
                 <div>
                     <h2 class="nameOfProject"><b>Skynova 🛰️</b></h2>
-                    <p>This project is a modern web application that showcases my front-end development skills, built primarily with HTML and CSS for structure and styling, and enhanced with JavaScript to provide interactive features and a dynamic user experience. The application demonstrates responsive design principles, ensuring usability across various devices and screen sizes, and highlights my ability to create visually appealing, user-friendly interfaces. Through this project, I have gained practical experience in combining different web technologies to deliver a seamless and engaging web solution.</p>
+                    <p>Multi-page website built during my technical high school internship in May 2024: a responsive layout in HTML, CSS and vanilla JavaScript, delivered together with technical documentation.</p>
+                    <ul class="tags" aria-label="Technologies">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                        <li>Internship</li>
+                    </ul>
                     <a href="https://k4rdel.github.io/praktyki/" target="_blank" class="btn button">Live Project</a>
                     <a href="https://github.com/k4rdel/praktyki" target="_blank" class="btn button">Github</a>
-                </div>
-            </div>
-            <div class="col-lg-4 project">
-                <div>
-                    <img src="wojtsoft.webp" alt="Preview of the Wojt-soft website" width="800" height="418" loading="lazy">
-                </div>
-                <div>
-                    <h2 class="nameOfProject"><b>Wojt-soft 🏢</b></h2>
-                    <p>A modern business website built in WordPress for an IT and ERP services company. The site presents the company’s services, ERP solutions, and contact information in a clean and professional layout. It features clear navigation, responsive design, and minimalistic branding to ensure easy access to key information. I was responsible for the full design, structure, and implementation of the website.</p>
-                    <a href="https://wojtsoft.pl/" target="_blank" class="btn button">Live Project</a>
                 </div>
             </div>
         </div>
