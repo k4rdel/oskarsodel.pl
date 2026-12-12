@@ -4,7 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Oskar Sodel - Projects</title>
-    <link rel="canonical" href="https://www.sodel.pl/projects.html">
+    <meta name="description" content="Projects by Oskar Sodel – REST APIs, Flask web apps, a VS Code theme and client websites.">
+    <link rel="canonical" href="https://www.oskarsodel.pl/projects.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Oskar Sodel - Projects">
+    <meta property="og:description" content="Projects by Oskar Sodel – REST APIs, Flask web apps, a VS Code theme and client websites.">
+    <meta property="og:url" content="https://www.oskarsodel.pl/projects.html">
+    <meta property="og:image" content="https://www.oskarsodel.pl/me.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
@@ -22,9 +31,9 @@
         <nav class="navbar navbar-expand-sm navbar-dark">
             <div class="container-fluid">
                 <a class="navbar-brand" href="index.html">
-                    <img class="logo img-fluid" src="logo.png" alt="Logo">
+                    <img class="logo img-fluid" src="logo.png" alt="Oskar Sodel – home" width="50" height="50">
                 </a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar" aria-controls="collapsibleNavbar" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="collapse navbar-collapse justify-content-center " id="collapsibleNavbar">
@@ -47,31 +56,31 @@
         <div class="row projectsList">
             <div class="col-lg-4 project">
                 <div>
-                    <img src="f1stats.png" alt="preview photo of pokestore website">
+                    <img src="f1stats.webp" alt="F1Stats logo" width="800" height="450">
                 </div>
                 <div>
-                    <h1 class="nameOfProject"><b>F1Stats 🏁</b></h1>
-                    <p>AF1Stats is an asynchronous REST API built with FastAPI. It checks the local DB for drivers or races and, if missing, fetches data from an external API, computes key metrics (avg start/end position, win percentage, pole positions, podiums), persists results to PostgreSQL and returns them to the client. The project emphasizes performance (async/await, httpx), reliability (Alembic migrations) and production readiness (Docker, rate limiting).</p>
+                    <h2 class="nameOfProject"><b>F1Stats 🏁</b></h2>
+                    <p>F1Stats is an asynchronous REST API built with FastAPI. It checks the local DB for drivers or races and, if missing, fetches data from an external API, computes key metrics (avg start/end position, win percentage, pole positions, podiums), persists results to PostgreSQL and returns them to the client. The project emphasizes performance (async/await, httpx), reliability (Alembic migrations) and production readiness (Docker, rate limiting).</p>
                     <a href="https://f1stats-production-55c7.up.railway.app/" target="_blank" class="btn button">Live Project</a>
                     <a href="https://github.com/k4rdel/f1stats" target="_blank" class="btn button">Github</a>
                 </div>
             </div>
             <div class="col-lg-4 project">
                 <div>
-                    <img src="pokestore.png" alt="preview photo of pokestore website">
+                    <img src="pokestore.webp" alt="Preview of the PokeStore website" width="800" height="390">
                 </div>
                 <div>
-                    <h1 class="nameOfProject"><b>PokeStore 🛍️</b></h1>
+                    <h2 class="nameOfProject"><b>PokeStore 🛍️</b></h2>
                     <p>Flask-based web application that provides a clean interface for viewing Pokemon card sets and individual cards, searching the card catalog, and managing a personal collection. It is designed to be extensible and suitable as a small production prototype.</p>
                     <a href="https://github.com/k4rdel/pokestore" target="_blank" class="btn button">Github</a>
                 </div>
             </div>
             <div class="col-lg-4 project">
                 <div>
-                    <img src="slateneon.png" alt="preview photo of slate neon theme">
+                    <img src="slateneon.webp" alt="Preview of the Slate Neon theme in VS Code" width="478" height="312">
                 </div>
                 <div>
-                    <h1 class="nameOfProject"><b>Slate Neon 🟩</b></h1>
+                    <h2 class="nameOfProject"><b>Slate Neon 🟩</b></h2>
                     <p>Slate Neon is a dark, minimalist color theme for Visual Studio Code with vibrant neon accents.
 It features high contrast, colorful highlights for syntax elements and UI, making code easy to read and visually appealing.
 The theme supports popular languages like HTML, CSS, JavaScript, and Python.</p>
@@ -81,10 +90,10 @@ The theme supports popular languages like HTML, CSS, JavaScript, and Python.</p>
             </div>
             <div class="col-lg-4 project">
                 <div>
-                    <img src="onlinestore.png" alt="preview photo of online store website">
+                    <img src="onlinestore.webp" alt="Preview of the Online Store website" width="800" height="452" loading="lazy">
                 </div>
                 <div>
-                    <h1 class="nameOfProject"><b>Online Store 🛒</b></h1>
+                    <h2 class="nameOfProject"><b>Online Store 🛒</b></h2>
                     <p>This project is a comprehensive online store application that demonstrates a full-stack web development approach, featuring both frontend and backend components. The frontend is primarily built with HTML and CSS, providing a clean, user-friendly interface and responsive design, while JavaScript enhances interactivity and user experience. The backend is developed in Python, offering robust server-side logic, including product management, user authentication, and order processing. The project showcases my ability to integrate multiple technologies and create a seamless e-commerce platform, highlighting skills in web development, UI/UX design, and backend programming.</p>
                     <a href="https://online-store-38w4.onrender.com/home" target="_blank" class="btn button">Live Project</a>
                     <a href="https://github.com/k4rdel/online-store" target="_blank" class="btn button">Github</a>
@@ -92,10 +101,10 @@ The theme supports popular languages like HTML, CSS, JavaScript, and Python.</p>
             </div>
             <div class="col-lg-4 project">
                 <div>
-                    <img src="skynova.png" alt="preview photo of skynova webiste">
+                    <img src="skynova.webp" alt="Preview of the Skynova website" width="800" height="448" loading="lazy">
                 </div>
                 <div>
-                    <h1 class="nameOfProject"><b>Skynova 🛰️</b></h1>
+                    <h2 class="nameOfProject"><b>Skynova 🛰️</b></h2>
                     <p>This project is a modern web application that showcases my front-end development skills, built primarily with HTML and CSS for structure and styling, and enhanced with JavaScript to provide interactive features and a dynamic user experience. The application demonstrates responsive design principles, ensuring usability across various devices and screen sizes, and highlights my ability to create visually appealing, user-friendly interfaces. Through this project, I have gained practical experience in combining different web technologies to deliver a seamless and engaging web solution.</p>
                     <a href="https://k4rdel.github.io/praktyki/" target="_blank" class="btn button">Live Project</a>
                     <a href="https://github.com/k4rdel/praktyki" target="_blank" class="btn button">Github</a>
@@ -103,10 +112,10 @@ The theme supports popular languages like HTML, CSS, JavaScript, and Python.</p>
             </div>
             <div class="col-lg-4 project">
                 <div>
-                    <img src="wojtsoft.png" alt="preview photo of wojt-soft website">
+                    <img src="wojtsoft.webp" alt="Preview of the Wojt-soft website" width="800" height="418" loading="lazy">
                 </div>
                 <div>
-                    <h1 class="nameOfProject"><b>Wojt-soft 🏢</b></h1>
+                    <h2 class="nameOfProject"><b>Wojt-soft 🏢</b></h2>
                     <p>A modern business website built in WordPress for an IT and ERP services company. The site presents the company’s services, ERP solutions, and contact information in a clean and professional layout. It features clear navigation, responsive design, and minimalistic branding to ensure easy access to key information. I was responsible for the full design, structure, and implementation of the website.</p>
                     <a href="https://wojtsoft.pl/" target="_blank" class="btn button">Live Project</a>
                 </div>
@@ -116,16 +125,16 @@ The theme supports popular languages like HTML, CSS, JavaScript, and Python.</p>
 
     <footer class="text-center sidePages">
         <div class="container-fluid p-2">
-            <nav class="footer-nav">
-                <a href="mailto:sodeloskar22@gmail.com"><i class="bi bi-envelope-fill"></i></a>
-                <a href="https://github.com/k4rdel/" target="_blank"><i class="bi bi-github"></i></a>
-                <a href="https://www.linkedin.com/in/oskar-sodel-80b363299/" target="_blank"><i class="bi bi-linkedin"></i></a>
+            <nav class="footer-nav" aria-label="Social links">
+                <a href="mailto:sodeloskar22@gmail.com" aria-label="Email"><i class="bi bi-envelope-fill" aria-hidden="true"></i></a>
+                <a href="https://github.com/k4rdel/" target="_blank" aria-label="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
+                <a href="https://www.linkedin.com/in/oskar-sodel-80b363299/" target="_blank" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
             </nav>
         </div>
     </footer>
 
     <script src="app.js"></script>
     <script src="projects-3d.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script> 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

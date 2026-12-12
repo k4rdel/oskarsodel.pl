@@ -2,6 +2,7 @@
 (function(){
     const cards = document.querySelectorAll('.project');
     if (!cards.length) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
     const MAX_ROT = 18;
     const IMG_MOVE = 20;

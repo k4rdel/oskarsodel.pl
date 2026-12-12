@@ -7,28 +7,23 @@
 
 
 <url>
-  <loc>https://www.sodel.pl/</loc>
-  <lastmod>2025-10-15T22:08:27+00:00</lastmod>
+  <loc>https://www.oskarsodel.pl/</loc>
+  <lastmod>2026-12-12T00:00:00+00:00</lastmod>
   <priority>1.00</priority>
 </url>
 <url>
-  <loc>https://www.sodel.pl/index.html</loc>
-  <lastmod>2025-10-15T22:08:27+00:00</lastmod>
+  <loc>https://www.oskarsodel.pl/about.html</loc>
+  <lastmod>2026-12-12T00:00:00+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
-  <loc>https://www.sodel.pl/about.html</loc>
-  <lastmod>2025-10-15T22:08:27+00:00</lastmod>
+  <loc>https://www.oskarsodel.pl/projects.html</loc>
+  <lastmod>2026-12-12T00:00:00+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
-  <loc>https://www.sodel.pl/projects.html</loc>
-  <lastmod>2025-10-15T22:08:27+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://www.sodel.pl/contact.html</loc>
-  <lastmod>2025-10-15T22:08:27+00:00</lastmod>
+  <loc>https://www.oskarsodel.pl/contact.html</loc>
+  <lastmod>2026-12-12T00:00:00+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 
